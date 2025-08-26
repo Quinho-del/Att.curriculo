@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+.header img{
+    width: 210px;
+    height: 200px;
+    border-radius:50%;
+    margin-bottom: 30px;
+
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background-color: blue;
+  color:black;
+  font-family: "Inter", system-ui, sans-serif;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-bottom: 4px;
+  font-size: 2.2rem;
+  color: #111;
+}
+
+h2 {
+  margin-top: 32px;
+  margin-bottom: 12px;
+  border-left: 4px solid var(--primary);
+  padding-left: 8px;
+  font-size: 1.4rem;
+  color:aqua;
+}
+
+.email a {
+  color: blueviolet;
+  text-decoration: none;
+}
+
+.email a:hover {
+  text-decoration: underline;
+}
+
+.Form {
+  margin-bottom: 16px;
+}
+
+.Exp {
+  display: flex;
+  flex-wrap: wrap;
+  font-weight: 600;
+}
+
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.Hab {
+  background: rgb(238, 53, 53);
+  border: 1px solid purple;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.Hab:hover {
+  background: black;
+  color: #9d7070;
+  cursor: default;
+}
+
+ul {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
